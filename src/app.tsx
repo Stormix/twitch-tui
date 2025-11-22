@@ -1,20 +1,15 @@
-import { Text } from "ink";
 import { MainLayout } from "./layout/main";
-import { AppProvider } from "./providers/app";
+import { Providers } from "./providers";
 
 type Props = {
   channel: string | undefined;
 };
 
-const App = ({ channel = "stormix_dev" }: Props) => {
+const App = ({ channel = "k4sen" }: Props) => {
   return (
-    <AppProvider channel={channel}>
-      <MainLayout>
-        <Text>
-          Hello, <Text color='green'>{channel}</Text>
-        </Text>
-      </MainLayout>
-    </AppProvider>
+    <Providers channel={channel}>
+      <MainLayout />
+    </Providers>
   );
 };
 

@@ -14,9 +14,12 @@
     "@mishieck/ink-titled-box": "^0.3.0",
     "commander": "^12.1.0",
     "ink": "^6.5.1",
-    "react": "^19.0.0"
+    "ink-text-input": "^6.0.0",
+    "react": "^19.0.0",
+    "tmi.js": "^1.8.5"
   },
   "devDependencies": {
+    "@types/tmi.js": "^1.8.6",
     "@biomejs/biome": "2.3.7",
     "@types/bun": "latest",
     "@types/react": "^19.0.0",
